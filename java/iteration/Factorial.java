@@ -12,6 +12,6 @@ public class Factorial {
         }
 
         System.out.printf("%d! = %d", n, fact);
-
+        // System.out.println(n + "! = " + fact);
     }
 }
