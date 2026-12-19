@@ -1,0 +1,16 @@
+Hotel
+
+Boutique
+Medical Store
+
+Courier
+Hospital
+
+Insurance
+
+Hostel (Ajeet)
+Salon (Parineeta)
+Online Assessment (Aman)
+College Management (Raj)
+College Placement (Ankit)
+Blood Bank (Gulam)

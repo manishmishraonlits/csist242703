@@ -4,6 +4,9 @@ public class Factorial {
     public static void main(String[] args) {
         int fact = 1;
         Scanner scanner = new Scanner(System.in);
+        Factorial factorial = new Factorial();
+        System.out.println("factorial: " + factorial);
+        System.out.println("scanner: " + scanner);
         System.out.printf("Enter a number: ");
         int n = scanner.nextInt();
 
@@ -13,5 +16,7 @@ public class Factorial {
 
         System.out.printf("%d! = %d", n, fact);
         // System.out.println(n + "! = " + fact);
+
+        scanner.close();
     }
 }
